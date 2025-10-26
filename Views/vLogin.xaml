@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="jcaillaguaS2.Views.vLogin">
+    <VerticalStackLayout
+        Padding="30"
+        Spacing="30">
+        <Label 
+            Text="Login de acceso al sistema"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" 
+            FontSize="20"
+            TextColor="White"/>
+        <Entry
+            x:Name="txtUsuario"
+            Placeholder="Ingrese su usuario"/>
+        <Entry
+            x:Name="txtContrasena"
+            Placeholder="Ingrese su Contraseña"
+            IsPassword="True"/>
+        <Button
+            x:Name="btnIniciar"
+            Text="Iniciar Sesión"
+            BackgroundColor="DarkBlue"
+            TextColor="White"
+            Clicked="btnIniciar_Clicked_1"/>
+    </VerticalStackLayout>
+</ContentPage>
